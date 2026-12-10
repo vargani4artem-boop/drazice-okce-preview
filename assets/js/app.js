@@ -1,12 +1,12 @@
 /**
- * Drazice OKCE 50-200 (Bogemia) — Interactive UI, Swipe Gallery, 6-Model Tabs,
+ * Dražice OKCE 50-200 (Bogemia) — Interactive UI, Swipe Gallery, 6-Model Tabs,
  * Collapsible Mobile Specs, Multi-Factor 6-Step Quiz (50-200 L), Modals & Verified Lead Delivery
  */
 (function () {
   'use strict';
 
   const GATEWAY_URL = './send-lead.php';
-  const MAKE_WEBHOOK_URL = ''; // Підключити окремий Make webhook для Drazice OKCE перед запуском реклами
+  const MAKE_WEBHOOK_URL = ''; // Підключити окремий Make webhook для Dražice OKCE перед запуском реклами
   const SITE_KEY = 'bogemia_drazice_okce';
 
   /* 0. Ad Attribution (UTM / gclid / fbclid) & Phone Click Analytics */
@@ -148,7 +148,7 @@
     mainLink.addEventListener('click', function (e) {
       e.preventDefault();
       lightboxImg.src = mainLink.getAttribute('href');
-      lightboxImg.alt = mainImg ? mainImg.alt : 'Drazice OKCE';
+      lightboxImg.alt = mainImg ? mainImg.alt : 'Dražice OKCE';
       if (lightboxCaption && mainImg) {
         lightboxCaption.textContent = mainImg.alt;
       }
@@ -279,7 +279,7 @@
     }
   });
 
-  /* 5. Interactive 6-Step Boiler Selection Quiz (Verified Drazice OKCE 50-200 Specs) */
+  /* 5. Interactive 6-Step Boiler Selection Quiz (Verified Dražice OKCE 50-200 Specs) */
   const quizSteps = document.querySelectorAll('.quiz-step');
   const quizFill = document.querySelector('.quiz-progress-fill');
   const quizStepText = document.querySelector('.quiz-step-label');
@@ -295,74 +295,74 @@
 
   const QUIZ_MODELS = {
     '50': {
-      title: 'Бойлер Drazice OKCE 50',
-      summaryLine: 'Бойлер Drazice OKCE 50 — 15 820 грн (50 л, факт. 49 л, для 1–2 осіб)',
+      title: 'Бойлер Dražice OKCE 50',
+      summaryLine: 'Бойлер Dražice OKCE 50 — 15 820 грн (50 л, факт. 49 л, для 1–2 осіб)',
       price: '15 820 грн',
       specs: "Номін. / факт. об'єм: 50 / 49 л (змішаної води 40 °C — 80,8 л) · Габарити: 585 × Ø 524 мм · Сухий керамічний ТЕН 2,2 кВт · IP44",
-      img: './assets/img/model-50.webp',
-      alt: 'Бойлер Drazice OKCE 50 — фото анфас у масштабі',
+      img: './assets/img/model-50.webp?v=2026_dz2',
+      alt: 'Бойлер Dražice OKCE 50 — фото анфас у масштабі',
       badge: 'В наявності на складі',
-      orderAttr: 'Бойлер Drazice OKCE 50 (15 820 грн)',
+      orderAttr: 'Бойлер Dražice OKCE 50 (15 820 грн)',
       weightKg: '77 кг',
       anchors: '2 анкери (крок 450 мм, універсальний підвіс 300–468 мм)'
     },
     '80': {
-      title: 'Бойлер Drazice OKCE 80',
-      summaryLine: 'Бойлер Drazice OKCE 80 — 16 275 грн (80 л, факт. 75 л, для 2–3 осіб)',
+      title: 'Бойлер Dražice OKCE 80',
+      summaryLine: 'Бойлер Dražice OKCE 80 — 16 275 грн (80 л, факт. 75 л, для 2–3 осіб)',
       price: '16 275 грн',
       specs: "Номін. / факт. об'єм: 80 / 75 л (змішаної води 40 °C — 138,7 л) · Габарити: 757 × Ø 524 мм · Сухий керамічний ТЕН 2,2 кВт · IP44",
-      img: './assets/img/model-80.webp',
-      alt: 'Бойлер Drazice OKCE 80 — фото анфас у масштабі',
+      img: './assets/img/model-80.webp?v=2026_dz2',
+      alt: 'Бойлер Dražice OKCE 80 — фото анфас у масштабі',
       badge: 'Хіт вибору · В наявності на складі',
-      orderAttr: 'Бойлер Drazice OKCE 80 (16 275 грн)',
+      orderAttr: 'Бойлер Dražice OKCE 80 (16 275 грн)',
       weightKg: '107 кг',
       anchors: '2 анкери (крок 450 мм, універсальний підвіс 300–468 мм)'
     },
     '100': {
-      title: 'Бойлер Drazice OKCE 100',
-      summaryLine: 'Бойлер Drazice OKCE 100 — 17 010 грн (100 л, факт. 97 л, для 2–4 осіб)',
+      title: 'Бойлер Dražice OKCE 100',
+      summaryLine: 'Бойлер Dražice OKCE 100 — 17 010 грн (100 л, факт. 97 л, для 2–4 осіб)',
       price: '17 010 грн',
       specs: "Номін. / факт. об'єм: 100 / 97 л (змішаної води 40 °C — 165,4 л) · Габарити: 902 × Ø 524 мм · Сухий керамічний ТЕН 2,2 кВт · IP44",
-      img: './assets/img/model-100.webp',
-      alt: 'Бойлер Drazice OKCE 100 — фото анфас у масштабі',
+      img: './assets/img/model-100.webp?v=2026_dz2',
+      alt: 'Бойлер Dražice OKCE 100 — фото анфас у масштабі',
       badge: 'Хіт вибору · В наявності на складі',
-      orderAttr: 'Бойлер Drazice OKCE 100 (17 010 грн)',
+      orderAttr: 'Бойлер Dražice OKCE 100 (17 010 грн)',
       weightKg: '136 кг',
       anchors: '2 анкери (крок 450 мм, універсальний підвіс 300–468 мм)'
     },
     '125': {
-      title: 'Бойлер Drazice OKCE 125',
-      summaryLine: 'Бойлер Drazice OKCE 125 — 18 305 грн (125 л, факт. 122 л, для 3–4 осіб)',
+      title: 'Бойлер Dražice OKCE 125',
+      summaryLine: 'Бойлер Dražice OKCE 125 — 18 305 грн (125 л, факт. 122 л, для 3–4 осіб)',
       price: '18 305 грн',
       specs: "Номін. / факт. об'єм: 125 / 122 л (змішаної води 40 °C — 231,1 л) · Габарити: 1067 × Ø 524 мм · Сухий керамічний ТЕН 2,2 кВт · IP44",
-      img: './assets/img/model-125.webp',
-      alt: 'Бойлер Drazice OKCE 125 — фото анфас у масштабі',
+      img: './assets/img/model-125.webp?v=2026_dz2',
+      alt: 'Бойлер Dražice OKCE 125 — фото анфас у масштабі',
       badge: 'В наявності на складі',
-      orderAttr: 'Бойлер Drazice OKCE 125 (18 305 грн)',
+      orderAttr: 'Бойлер Dražice OKCE 125 (18 305 грн)',
       weightKg: '165 кг',
       anchors: '2 анкери (крок 450 мм, універсальний підвіс 300–468 мм)'
     },
     '160': {
-      title: 'Бойлер Drazice OKCE 160',
-      summaryLine: 'Бойлер Drazice OKCE 160 — 19 950 грн (160 л, факт. 149 л, для 4–5 осіб)',
+      title: 'Бойлер Dražice OKCE 160',
+      summaryLine: 'Бойлер Dražice OKCE 160 — 19 950 грн (160 л, факт. 149 л, для 4–5 осіб)',
       price: '19 950 грн',
       specs: "Номін. / факт. об'єм: 160 / 149 л (змішаної води 40 °C — 242,8 л) · Габарити: 1255 × Ø 524 мм · Сухий керамічний ТЕН 2,2 кВт · IP44",
-      img: './assets/img/model-160.webp',
-      alt: 'Бойлер Drazice OKCE 160 — фото анфас у масштабі',
+      img: './assets/img/model-160.webp?v=2026_dz2',
+      alt: 'Бойлер Dražice OKCE 160 — фото анфас у масштабі',
       badge: 'В наявності на складі',
-      orderAttr: 'Бойлер Drazice OKCE 160 (19 950 грн)',
+      orderAttr: 'Бойлер Dražice OKCE 160 (19 950 грн)',
       weightKg: '198 кг',
       anchors: '2 анкери (крок 450 мм, універсальний підвіс 300–468 мм)'
     },
     '200': {
-      title: 'Бойлер Drazice OKCE 200',
-      summaryLine: 'Бойлер Drazice OKCE 200 — 29 890 грн (200 л, факт. 199 л, для 5–6+ осіб)',
+      title: 'Бойлер Dražice OKCE 200',
+      summaryLine: 'Бойлер Dražice OKCE 200 — 29 890 грн (200 л, факт. 199 л, для 5–6+ осіб)',
       price: '29 890 грн',
       specs: "Номін. / факт. об'єм: 200 / 199 л (змішаної води 40 °C — 331,3 л) · Габарити: 1300 × Ø 584 мм · Сухий керамічний ТЕН 2,2 кВт · IP44",
-      img: './assets/img/model-200.webp',
-      alt: 'Бойлер Drazice OKCE 200 — фото у масштабі',
+      img: './assets/img/model-200.webp?v=2026_dz2',
+      alt: 'Бойлер Dražice OKCE 200 — фото у масштабі',
       badge: 'В наявності на складі',
-      orderAttr: 'Бойлер Drazice OKCE 200 (29 890 грн)',
+      orderAttr: 'Бойлер Dražice OKCE 200 (29 890 грн)',
       weightKg: '265 кг',
       anchors: '4 анкери (верхній і нижній підвіс, крок 450 мм)'
     }
@@ -405,7 +405,7 @@
 
     const notes = [];
     if (mount.indexOf('Горизонтальний') !== -1) {
-      notes.push('Серія OKCE призначена лише для вертикального монтажу. Для горизонтального встановлення менеджер підбере для вас чеську серію Drazice OKCEV або плоску серію OKHE ONE/E.');
+      notes.push('Серія OKCE призначена лише для вертикального монтажу. Для горизонтального встановлення менеджер підбере для вас серію Dražice OKCEV або плоску серію Dražice OKHE ONE/E.');
     }
     if (special.indexOf('СЕС') !== -1) {
       notes.push('Для сонячної електростанції (СЕС) доступні модифікації OKCE 125 / 160 / 200 із двома ТЕНами 2/2 кВт (4 кВт) — підкажемо точну комплектацію під ваш інвертор.');
@@ -536,7 +536,7 @@
       const submitBtn = form.querySelector('button[type="submit"]');
 
       const isProductOrder = Boolean(modalProductBlock && form === modalForm && modalProductBlock.style.display !== 'none');
-      const subject = subjectField ? subjectField.value : 'Заявка з лендінгу Drazice OKCE 50-200';
+      const subject = subjectField ? subjectField.value : 'Заявка з лендінгу Dražice OKCE 50-200';
       const offer = isProductOrder
         ? (offerRadio ? offerRadio.value : (offerSelect ? offerSelect.value : ''))
         : '';
