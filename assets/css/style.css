@@ -1144,20 +1144,24 @@ section[id],
 .video-feature-card {
   background: var(--dark-blue);
   border-radius: var(--radius-lg);
-  padding: 22px;
+  padding: 28px 34px;
   color: var(--white);
   display: grid;
-  grid-template-columns: 1.35fr 0.85fr;
-  gap: 26px;
+  grid-template-columns: minmax(270px, 320px) 1fr;
+  gap: 36px;
   align-items: center;
 }
 
 .video-feature-card video {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  max-width: 320px;
+  aspect-ratio: 9 / 16;
   border-radius: var(--radius-md);
-  background: #000000;
+  background: #111412;
+  object-fit: contain;
   display: block;
+  margin: 0 auto;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
 }
 
 .video-feature-body h3 {
@@ -2304,6 +2308,9 @@ section[id],
   .installers-card {
     padding: 18px 16px;
     gap: 18px;
+  }
+  .video-feature-card video {
+    max-width: 280px;
   }
   .installers-visual img {
     max-height: 260px;
